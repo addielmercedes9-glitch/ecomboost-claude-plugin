@@ -37,5 +37,6 @@ Rules: use only real facts from the tools or the owner. No invented reviews, dis
 
 - Offer to publish the description and SEO into the store with `preview_listing_change`. Show the before/after and wait for an explicit yes before `apply_change`. One yes covers one preview.
 - For stock that isn't selling, offer `preview_opportunity_fix` with `clearance_discount` on the matching opportunity, and write the promo copy for it.
-- If a preview says `planAllowsApply: false`, say once that publishing needs a paid plan and give the `upgradeAt` link; the kit file is still theirs to use.
+- To use one of the ad texts in a Meta ad that is already running, read the ad with `get_campaign_ads` and show the change with `preview_ad_text_change`, with the same explicit yes.
+- If a preview says `planAllowsApply: false`, say once that publishing this change needs a paid plan and give the `upgradeAt` link; the kit file is still theirs to use.
 - After applying, say results are measured over 14 days with `get_action_outcomes`, and that listing changes can be undone.
